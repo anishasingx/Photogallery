@@ -1,0 +1,66 @@
+.nav-link 
+{
+  color: black;
+  transition: 0.3s;
+ 
+}
+.nav-link:hover
+{
+  color: rgb(150, 150, 236);
+ 
+}
+.navbar-toggler
+{
+  color: rgb(150, 150, 236);
+  outline: none;
+  border: none;
+}
+.navbar-toggler:focus
+{
+  box-shadow: none;
+ 
+}
+.icons a:hover
+{
+  color: rgb(122, 122, 227);
+  background-color: blue;
+}
+.form-control:focus
+{
+  box-shadow: none;
+}
+.banner
+{
+  height: 250px;
+  overflow: hidden;
+}
+.banner img
+{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+  
+}
+.overlay
+{
+  position: absolute;
+  inset:0 ;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.4s;
+}
+.overlay span
+{
+  color: white;
+  border: 2px solid white;
+  padding: 20px 40px;
+  font-size: 24px;
+  letter-spacing: 3px;
+}
+.post-img:hover .overlay
+{
+  opacity: 1;
+}
